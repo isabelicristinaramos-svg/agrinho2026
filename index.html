@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável - Reserva do Iguaçu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="complementary" aria-label="Ferramentas de Acessibilidade">
+        <div class="container accessibility-container">
+            <span>Acessibilidade:</span>
+            <button id="btn-font-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+            <button id="btn-font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+            <button id="btn-contrast" aria-label="Alternar alto contraste">Alto Contraste</button>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <strong>AgroSustentável</strong><span>Reserva</span>
+            </div>
+            <a href="#action-form" class="btn btn-primary">Fazer a Minha Parte</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Concurso Educação Digital 2026</span>
+                <h1>Produtividade no Campo e Respeito às Nossas Araucárias</h1>
+                <p>Em Reserva do Iguaçu, o futuro do agronegócio depende do equilíbrio. Descubra como alinhar a força da nossa produção agrícola com a preservação ambiental e a proteção das nossas bacias hidrográficas.</p>
+                <div class="hero-actions">
+                    <a href="#solucoes" class="btn btn-secondary">Conhecer Soluções</a>
+                    <a href="#action-form" class="btn btn-primary">Unir-se ao Movimento</a>
+                </div>
+            </div>
+            <div class="hero-image-placeholder">
+                <div class="abstract-graphic">
+                    <div class="circle dynamic-green"></div>
+                    <div class="circle dynamic-earth"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="challenges-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>O Cenário de Reserva do Iguaçu</h2>
+                <p>Nossos principais desafios e oportunidades para uma liderança agrícola sustentável regional.</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card challenge-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Proteção de Mananciais</h3>
+                    <p>Garantir que o manejo do solo nas lavouras vizinhas preserve a qualidade das águas que alimentam nossos rios e reservatórios hidroelétricos.</p>
+                </div>
+                <div class="card challenge-card">
+                    <div class="card-icon">🌲</div>
+                    <h3>Manejo de Araucárias</h3>
+                    <p>Integrar a conservação da Mata de Araucárias nativa com sistemas silvipastoris e agrícolas de precisão.</p>
+                </div>
+                <div class="card challenge-card">
+                    <div class="card-icon">🌾</div>
+                    <h3>Solo Protegido</h3>
+                    <p>Disseminar o plantio direto e a rotação de culturas para evitar a erosão nas áreas de relevo ondulado do município.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solucoes" class="carousel-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Tecnologias que Transformam o Futuro</h2>
+                <p>Práticas sustentáveis viáveis que unem tecnologia digital e o campo em nossa região.</p>
+            </div>
+            
+            <div class="carousel-container">
+                <div id="carousel-track" class="carousel-track">
+                    </div>
+                <div class="carousel-controls">
+                    <button id="carousel-prev" class="btn-nav" aria-label="Slide anterior">←</button>
+                    <button id="carousel-next" class="btn-nav" aria-label="Próximo slide">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Vozes do Campo Reservense</h2>
+                <p>Quem vive a realidade da terra apoia a transição para práticas inteligentes.</p>
+            </div>
+            <div class="grid grid-2">
+                <blockquote class="testimonial-item">
+                    <p>"A tecnologia de precisão nos permitiu reduzir a aplicação de insumos em 25% na última safra aqui em Reserva do Iguaçu. Menos custos, mais proteção para a nossa água."</p>
+                    <cite>— Carlos Eduardo S., Produtor Rural</cite>
+                </blockquote>
+                <blockquote class="testimonial-item">
+                    <p>"Como estudantes, entender que a agricultura forte caminha lado a lado com a biologia e a preservação das florestas nos prepara para o mercado do futuro."</p>
+                    <cite>— Mariana R., Estudante de Reserva do Iguaçu</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Dúvidas Frequentes</h2>
+                <p>Entenda os conceitos fundamentais do equilíbrio sustentável.</p>
+            </div>
+            <div id="faq-accordion" class="accordion-container">
+                </div>
+        </div>
+    </section>
+
+    <section id="action-form" class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-text">
+                <h2>Seja um Defensor do Futuro Sustentável</h2>
+                <p>Inscreva-se para receber o guia digital exclusivo de técnicas agrícolas sustentáveis adaptadas para o solo e clima de Reserva do Iguaçu.</p>
+            </div>
+            <div class="cta-card">
+                <form id="lead-form" onsubmit="event.preventDefault(); alert('Inscrição realizada com sucesso! Boa sorte no concurso.');">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" required placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Acadêmico / Pessoal</label>
+                        <input type="email" id="email" required placeholder="seu.email@exemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="profile">Seu Perfil</label>
+                        <select id="profile" required>
+                            <option value="">Selecione...</option>
+                            <option value="estudante">Estudante / Educador</option>
+                            <option value="produtor">Produtor Rural</option>
+                            <option value="comunidade">Membro da Comunidade</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Baixar Guia Gratuito</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Concurso Educação Digital. Desenvolvido focado nas soluções para Reserva do Iguaçu - PR.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
